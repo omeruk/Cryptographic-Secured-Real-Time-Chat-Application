@@ -1,4 +1,4 @@
-# Quantum-Secured Real-Time Chat Application
+# Cryptographic-Secured Real-Time Chat Application
 
 A secure chat application implementing quantum-inspired cryptography with automatic key rotation and real-time message encryption. This project demonstrates advanced security concepts including quantum key distribution simulation, automatic session management, and encrypted real-time communication.
 
